@@ -1,0 +1,19 @@
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Exports and personal data: never commit
+*.xlsx
+*.xls
+*.csv
+*.json
+backups/
+exports/
+
+# Secrets, in case any are ever added
+.env
+.env.*
+*.key
